@@ -42,4 +42,8 @@ $RECYCLE.BIN/
 .env
 
 # UTAM
+pageObjects/
 utam-lint.sarif
+
+# UTAM E2E reports (JUnit results, failure screenshots)
+reports/
